@@ -1,0 +1,2159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2008/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <Body>
+    <ReportItems>
+      <Line Name="Line1">
+        <Top>0.07722in</Top>
+        <Left>0.11666in</Left>
+        <Height>0in</Height>
+        <Width>8.62167in</Width>
+        <Style>
+          <Border>
+            <Style>Solid</Style>
+          </Border>
+        </Style>
+      </Line>
+      <Line Name="Line2">
+        <Top>0.07722in</Top>
+        <Left>0.11666in</Left>
+        <Height>3.17139in</Height>
+        <Width>0in</Width>
+        <ZIndex>1</ZIndex>
+        <Style>
+          <Border>
+            <Style>Solid</Style>
+          </Border>
+        </Style>
+      </Line>
+      <Line Name="Line3">
+        <Top>0.07722in</Top>
+        <Left>8.73833in</Left>
+        <Height>3.17139in</Height>
+        <Width>0in</Width>
+        <ZIndex>2</ZIndex>
+        <Style>
+          <Border>
+            <Style>Solid</Style>
+          </Border>
+        </Style>
+      </Line>
+      <Line Name="Line5">
+        <Top>3.24861in</Top>
+        <Left>0.11666in</Left>
+        <Height>0in</Height>
+        <Width>8.62167in</Width>
+        <ZIndex>3</ZIndex>
+        <Style>
+          <Border>
+            <Style>Solid</Style>
+          </Border>
+        </Style>
+      </Line>
+      <Textbox Name="Textbox30">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value />
+                <Style>
+                  <FontSize>12pt</FontSize>
+                </Style>
+              </TextRun>
+            </TextRuns>
+            <Style>
+              <TextAlign>Left</TextAlign>
+            </Style>
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox30</rd:DefaultName>
+        <Top>0.14666in</Top>
+        <Left>0.375in</Left>
+        <Height>0.25in</Height>
+        <Width>1.13333in</Width>
+        <ZIndex>4</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Textbox31">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value />
+                <Style>
+                  <FontSize>12pt</FontSize>
+                </Style>
+              </TextRun>
+            </TextRuns>
+            <Style>
+              <TextAlign>Left</TextAlign>
+            </Style>
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox31</rd:DefaultName>
+        <Top>0.59111in</Top>
+        <Left>0.375in</Left>
+        <Height>0.25in</Height>
+        <Width>1.13333in</Width>
+        <ZIndex>5</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Line Name="Line10">
+        <Top>0.96333in</Top>
+        <Left>0.11666in</Left>
+        <Height>0in</Height>
+        <Width>8.62167in</Width>
+        <ZIndex>6</ZIndex>
+        <Style>
+          <Border>
+            <Style>Solid</Style>
+          </Border>
+        </Style>
+      </Line>
+      <Line Name="Line11">
+        <Top>0.07722in</Top>
+        <Left>1.72167in</Left>
+        <Height>0.88611in</Height>
+        <Width>0in</Width>
+        <ZIndex>7</ZIndex>
+        <Style>
+          <Border>
+            <Style>Solid</Style>
+          </Border>
+        </Style>
+      </Line>
+      <Textbox Name="Textbox33">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value />
+                <Style />
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox33</rd:DefaultName>
+        <Top>0.07722in</Top>
+        <Left>1.73556in</Left>
+        <Height>0.25in</Height>
+        <Width>6.61667in</Width>
+        <ZIndex>8</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Textbox34">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value />
+                <Style />
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox33</rd:DefaultName>
+        <Top>0.32722in</Top>
+        <Left>1.72167in</Left>
+        <Height>0.25in</Height>
+        <Width>6.63056in</Width>
+        <ZIndex>9</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Textbox35">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value />
+                <Style />
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox33</rd:DefaultName>
+        <Top>0.59111in</Top>
+        <Left>1.73556in</Left>
+        <Height>0.25in</Height>
+        <Width>6.61667in</Width>
+        <ZIndex>10</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Textbox37">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>BP :</Value>
+                <Style />
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox37</rd:DefaultName>
+        <Top>1.03278in</Top>
+        <Left>0.43056in</Left>
+        <Height>0.25in</Height>
+        <Width>0.41667in</Width>
+        <ZIndex>11</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Textbox38">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value />
+                <Style />
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox38</rd:DefaultName>
+        <Top>1.03278in</Top>
+        <Left>0.91667in</Left>
+        <Height>0.25in</Height>
+        <Width>1.2in</Width>
+        <ZIndex>12</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Line Name="Line12">
+        <Top>1.35222in</Top>
+        <Left>0.11666in</Left>
+        <Height>0in</Height>
+        <Width>8.62167in</Width>
+        <ZIndex>13</ZIndex>
+        <Style>
+          <Border>
+            <Style>Solid</Style>
+          </Border>
+        </Style>
+      </Line>
+      <Line Name="Line13">
+        <Top>0.96333in</Top>
+        <Left>2.28in</Left>
+        <Height>0.38889in</Height>
+        <Width>0in</Width>
+        <ZIndex>14</ZIndex>
+        <Style>
+          <Border>
+            <Style>Solid</Style>
+          </Border>
+        </Style>
+      </Line>
+      <Textbox Name="Textbox39">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>Pules :</Value>
+                <Style />
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox37</rd:DefaultName>
+        <Top>1.03278in</Top>
+        <Left>2.34944in</Left>
+        <Height>0.25in</Height>
+        <Width>0.68056in</Width>
+        <ZIndex>15</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Textbox40">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value />
+                <Style />
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox38</rd:DefaultName>
+        <Top>1.03278in</Top>
+        <Left>3.09945in</Left>
+        <Height>0.25in</Height>
+        <Width>1.25277in</Width>
+        <ZIndex>16</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Line Name="Line14">
+        <Top>0.97722in</Top>
+        <Left>4.52167in</Left>
+        <Height>0.375in</Height>
+        <Width>0in</Width>
+        <ZIndex>17</ZIndex>
+        <Style>
+          <Border>
+            <Style>Solid</Style>
+          </Border>
+        </Style>
+      </Line>
+      <Textbox Name="Textbox41">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>Spo2 :</Value>
+                <Style />
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox37</rd:DefaultName>
+        <Top>1.03278in</Top>
+        <Left>4.57722in</Left>
+        <Height>0.25in</Height>
+        <Width>0.58334in</Width>
+        <ZIndex>18</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Textbox42">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value />
+                <Style />
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox38</rd:DefaultName>
+        <Top>1.03278in</Top>
+        <Left>5.23001in</Left>
+        <Height>0.25in</Height>
+        <Width>1.25277in</Width>
+        <ZIndex>19</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Line Name="Line15">
+        <Top>0.96333in</Top>
+        <Left>6.63833in</Left>
+        <Height>0.38889in</Height>
+        <Width>0in</Width>
+        <ZIndex>20</ZIndex>
+        <Style>
+          <Border>
+            <Style>Solid</Style>
+          </Border>
+        </Style>
+      </Line>
+      <Textbox Name="Textbox43">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>Weight :</Value>
+                <Style />
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox37</rd:DefaultName>
+        <Top>1.01889in</Top>
+        <Left>6.68in</Left>
+        <Height>0.25in</Height>
+        <Width>0.58334in</Width>
+        <ZIndex>21</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Textbox44">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value />
+                <Style />
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox38</rd:DefaultName>
+        <Top>1.01889in</Top>
+        <Left>7.33278in</Left>
+        <Height>0.25in</Height>
+        <Width>1.0861in</Width>
+        <ZIndex>22</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Textbox45">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>Quick Notes</Value>
+                <Style />
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox45</rd:DefaultName>
+        <Top>1.40778in</Top>
+        <Left>0.41667in</Left>
+        <Height>0.25in</Height>
+        <Width>1.41889in</Width>
+        <ZIndex>23</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Textbox46">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>Complaints</Value>
+                <Style />
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox45</rd:DefaultName>
+        <Top>1.68556in</Top>
+        <Left>0.40278in</Left>
+        <Height>0.25in</Height>
+        <Width>1.43278in</Width>
+        <ZIndex>24</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Textbox47">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>Systemic Examination</Value>
+                <Style />
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox45</rd:DefaultName>
+        <Top>1.97722in</Top>
+        <Left>0.41667in</Left>
+        <Height>0.25in</Height>
+        <Width>1.41889in</Width>
+        <ZIndex>25</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Textbox48">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value>Diagnisis</Value>
+                <Style />
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox45</rd:DefaultName>
+        <Top>2.28278in</Top>
+        <Left>0.41667in</Left>
+        <Height>0.25in</Height>
+        <Width>1.41889in</Width>
+        <ZIndex>26</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Textbox49">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value />
+                <Style />
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox45</rd:DefaultName>
+        <Top>1.40778in</Top>
+        <Left>1.89111in</Left>
+        <Height>0.25in</Height>
+        <Width>6.54167in</Width>
+        <ZIndex>27</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Textbox50">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value />
+                <Style />
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox45</rd:DefaultName>
+        <Top>1.70222in</Top>
+        <Left>1.89111in</Left>
+        <Height>0.25in</Height>
+        <Width>6.54167in</Width>
+        <ZIndex>28</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Textbox51">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value />
+                <Style />
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox45</rd:DefaultName>
+        <Top>1.99389in</Top>
+        <Left>1.89111in</Left>
+        <Height>0.25in</Height>
+        <Width>6.52778in</Width>
+        <ZIndex>29</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Textbox Name="Textbox52">
+        <CanGrow>true</CanGrow>
+        <KeepTogether>true</KeepTogether>
+        <Paragraphs>
+          <Paragraph>
+            <TextRuns>
+              <TextRun>
+                <Value />
+                <Style />
+              </TextRun>
+            </TextRuns>
+            <Style />
+          </Paragraph>
+        </Paragraphs>
+        <rd:DefaultName>Textbox45</rd:DefaultName>
+        <Top>2.28278in</Top>
+        <Left>1.89111in</Left>
+        <Height>0.25in</Height>
+        <Width>6.52778in</Width>
+        <ZIndex>30</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+          <PaddingBottom>2pt</PaddingBottom>
+        </Style>
+      </Textbox>
+      <Line Name="Line16">
+        <Top>2.63833in</Top>
+        <Left>0.11666in</Left>
+        <Height>0in</Height>
+        <Width>8.62167in</Width>
+        <ZIndex>31</ZIndex>
+        <Style>
+          <Border>
+            <Style>Solid</Style>
+          </Border>
+        </Style>
+      </Line>
+      <Tablix Name="Tablix2">
+        <TablixBody>
+          <TablixColumns>
+            <TablixColumn>
+              <Width>4.31666in</Width>
+            </TablixColumn>
+            <TablixColumn>
+              <Width>1.73862in</Width>
+            </TablixColumn>
+            <TablixColumn>
+              <Width>1.53736in</Width>
+            </TablixColumn>
+            <TablixColumn>
+              <Width>0.43736in</Width>
+            </TablixColumn>
+          </TablixColumns>
+          <TablixRows>
+            <TablixRow>
+              <Height>0.25in</Height>
+              <TablixCells>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox53">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>Medicine</Value>
+                              <Style />
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox53</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Color>LightGrey</Color>
+                          <Style>Solid</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox55">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>Dosage</Value>
+                              <Style />
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox55</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Color>LightGrey</Color>
+                          <Style>Solid</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox57">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>Freq.-Duration</Value>
+                              <Style />
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox57</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Color>LightGrey</Color>
+                          <Style>Solid</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox59">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>Qty</Value>
+                              <Style />
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox59</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Color>LightGrey</Color>
+                          <Style>Solid</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.25in</Height>
+              <TablixCells>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox54">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value />
+                              <Style />
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox54</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Color>LightGrey</Color>
+                          <Style>Solid</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox56">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value />
+                              <Style />
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox56</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Color>LightGrey</Color>
+                          <Style>Solid</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="ClinicName">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=Fields!ClinicName.Value</Value>
+                              <Style />
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>ClinicName</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Color>LightGrey</Color>
+                          <Style>Solid</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox60">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value />
+                              <Style />
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox60</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Color>LightGrey</Color>
+                          <Style>Solid</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+              </TablixCells>
+            </TablixRow>
+          </TablixRows>
+        </TablixBody>
+        <TablixColumnHierarchy>
+          <TablixMembers>
+            <TablixMember />
+            <TablixMember />
+            <TablixMember />
+            <TablixMember />
+          </TablixMembers>
+        </TablixColumnHierarchy>
+        <TablixRowHierarchy>
+          <TablixMembers>
+            <TablixMember>
+              <KeepWithGroup>After</KeepWithGroup>
+            </TablixMember>
+            <TablixMember>
+              <Group Name="Details" />
+            </TablixMember>
+          </TablixMembers>
+        </TablixRowHierarchy>
+        <DataSetName>DataSet1</DataSetName>
+        <Top>2.69389in</Top>
+        <Left>0.40278in</Left>
+        <Height>0.5in</Height>
+        <Width>8.03in</Width>
+        <ZIndex>32</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+        </Style>
+      </Tablix>
+    </ReportItems>
+    <Height>3.28in</Height>
+    <Style />
+  </Body>
+  <Width>8.99667in</Width>
+  <Page>
+    <PageHeader>
+      <Height>1.74667in</Height>
+      <PrintOnFirstPage>true</PrintOnFirstPage>
+      <PrintOnLastPage>true</PrintOnLastPage>
+      <ReportItems>
+        <Image Name="Image3">
+          <Source>Embedded</Source>
+          <Value>WhatsAppImage20250922at103828PM</Value>
+          <Sizing>FitProportional</Sizing>
+          <Top>0.125in</Top>
+          <Left>3.85778in</Left>
+          <Height>0.78278in</Height>
+          <Width>0.76667in</Width>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+          </Style>
+        </Image>
+        <Textbox Name="Textbox23">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value> Dr. Rupesh S. Patni</Value>
+                  <Style>
+                    <FontSize>16pt</FontSize>
+                    <FontWeight>Bold</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>Textbox23</rd:DefaultName>
+          <Top>0.125in</Top>
+          <Left>4.62444in</Left>
+          <Height>0.38333in</Height>
+          <Width>3.99167in</Width>
+          <ZIndex>1</ZIndex>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="Textbox24">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>               B.H.M.S.</Value>
+                  <Style>
+                    <FontSize>14pt</FontSize>
+                    <FontWeight>Bold</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>Textbox24</rd:DefaultName>
+          <Top>0.50833in</Top>
+          <Left>4.62444in</Left>
+          <Height>0.25in</Height>
+          <Width>3.99167in</Width>
+          <ZIndex>2</ZIndex>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="Textbox25">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>                    Reg. No. 22532</Value>
+                  <Style>
+                    <FontSize>14pt</FontSize>
+                    <FontWeight>Bold</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>Textbox25</rd:DefaultName>
+          <Top>0.75833in</Top>
+          <Left>4.62444in</Left>
+          <Height>0.25in</Height>
+          <Width>3.99167in</Width>
+          <ZIndex>3</ZIndex>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="Textbox26">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>                    CCMP(MUHS)</Value>
+                  <Style>
+                    <FontSize>14pt</FontSize>
+                    <FontWeight>Bold</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>Textbox26</rd:DefaultName>
+          <Top>1.00833in</Top>
+          <Left>4.62444in</Left>
+          <Height>0.25in</Height>
+          <Width>3.99167in</Width>
+          <ZIndex>4</ZIndex>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="Textbox27">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>Vijaya Clinic</Value>
+                  <Style>
+                    <FontSize>16pt</FontSize>
+                    <FontWeight>Bold</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>Textbox27</rd:DefaultName>
+          <Top>0.125in</Top>
+          <Left>0.25in</Left>
+          <Height>0.38333in</Height>
+          <Width>3.60778in</Width>
+          <ZIndex>5</ZIndex>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="Textbox28">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>4,Sikruti, Ganesh Wadi, Juna Aadgaon Naka,panchavati, Nashik-3</Value>
+                  <Style>
+                    <FontSize>14pt</FontSize>
+                    <FontWeight>Bold</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>Textbox28</rd:DefaultName>
+          <Top>0.50833in</Top>
+          <Left>0.25in</Left>
+          <Height>0.5in</Height>
+          <Width>3.60778in</Width>
+          <ZIndex>6</ZIndex>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="Textbox29">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>Mobile No.9422254995</Value>
+                  <Style>
+                    <FontSize>14pt</FontSize>
+                    <FontWeight>Bold</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>Textbox29</rd:DefaultName>
+          <Top>1.00833in</Top>
+          <Left>0.25in</Left>
+          <Height>0.25in</Height>
+          <Width>3.60778in</Width>
+          <ZIndex>7</ZIndex>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Line Name="Line6">
+          <Top>0.09722in</Top>
+          <Left>0.105in</Left>
+          <Height>0in</Height>
+          <Width>8.63333in</Width>
+          <ZIndex>8</ZIndex>
+          <Style>
+            <Border>
+              <Style>Solid</Style>
+            </Border>
+          </Style>
+        </Line>
+        <Line Name="Line7">
+          <Top>0.09722in</Top>
+          <Left>8.73833in</Left>
+          <Height>1.60944in</Height>
+          <Width>0in</Width>
+          <ZIndex>9</ZIndex>
+          <Style>
+            <Border>
+              <Style>Solid</Style>
+            </Border>
+          </Style>
+        </Line>
+        <Line Name="Line8">
+          <Top>0.09722in</Top>
+          <Left>0.105in</Left>
+          <Height>1.60944in</Height>
+          <Width>0in</Width>
+          <ZIndex>10</ZIndex>
+          <Style>
+            <Border>
+              <Style>Solid</Style>
+            </Border>
+          </Style>
+        </Line>
+        <Line Name="Line9">
+          <Top>1.38278in</Top>
+          <Left>0.105in</Left>
+          <Height>0in</Height>
+          <Width>8.63333in</Width>
+          <ZIndex>11</ZIndex>
+          <Style>
+            <Border>
+              <Style>Solid</Style>
+            </Border>
+          </Style>
+        </Line>
+        <Line Name="Line18">
+          <Top>1.43in</Top>
+          <Left>0.09167in</Left>
+          <Height>0in</Height>
+          <Width>8.64667in</Width>
+          <ZIndex>12</ZIndex>
+          <Style>
+            <Border>
+              <Style>Solid</Style>
+            </Border>
+          </Style>
+        </Line>
+        <Line Name="Line19">
+          <Top>1.70667in</Top>
+          <Left>0.11666in</Left>
+          <Height>0in</Height>
+          <Width>8.64667in</Width>
+          <ZIndex>13</ZIndex>
+          <Style>
+            <Border>
+              <Style>Solid</Style>
+            </Border>
+          </Style>
+        </Line>
+      </ReportItems>
+      <Style>
+        <Border>
+          <Style>None</Style>
+        </Border>
+      </Style>
+    </PageHeader>
+    <PageFooter>
+      <Height>3.75277in</Height>
+      <PrintOnFirstPage>true</PrintOnFirstPage>
+      <PrintOnLastPage>true</PrintOnLastPage>
+      <ReportItems>
+        <Textbox Name="Textbox61">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>Advice :</Value>
+                  <Style />
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>Textbox61</rd:DefaultName>
+          <Top>0.07in</Top>
+          <Left>0.375in</Left>
+          <Height>0.25in</Height>
+          <Width>0.71667in</Width>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="Textbox62">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value />
+                  <Style />
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>Textbox62</rd:DefaultName>
+          <Top>0.07in</Top>
+          <Left>1.16111in</Left>
+          <Height>0.25in</Height>
+          <Width>7.33889in</Width>
+          <ZIndex>1</ZIndex>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="Textbox63">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value />
+                  <Style />
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value />
+                  <Style />
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value />
+                  <Style />
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value />
+                  <Style />
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value />
+                  <Style />
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value />
+                  <Style />
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value />
+                  <Style />
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value xml:space="preserve">     </Value>
+                  <Style />
+                </TextRun>
+                <TextRun>
+                  <Value>  Dr. Rupesh S. Patni</Value>
+                  <Style>
+                    <FontSize>14pt</FontSize>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style>
+                <TextAlign>Center</TextAlign>
+              </Style>
+            </Paragraph>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>  Reg No.:</Value>
+                  <Style>
+                    <FontSize>12pt</FontSize>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style>
+                <TextAlign>Left</TextAlign>
+              </Style>
+            </Paragraph>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value />
+                  <Style>
+                    <FontSize>14pt</FontSize>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style>
+                <TextAlign>Center</TextAlign>
+              </Style>
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>Textbox63</rd:DefaultName>
+          <Top>0.47833in</Top>
+          <Left>5.67167in</Left>
+          <Height>1.71333in</Height>
+          <Width>2.76111in</Width>
+          <ZIndex>2</ZIndex>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="Textbox64">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>Page No:</Value>
+                  <Style />
+                </TextRun>
+              </TextRuns>
+              <Style>
+                <TextAlign>Right</TextAlign>
+              </Style>
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>Textbox64</rd:DefaultName>
+          <Top>2.32833in</Top>
+          <Left>7.76333in</Left>
+          <Height>0.25in</Height>
+          <Width>1in</Width>
+          <ZIndex>3</ZIndex>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Line Name="Line17">
+          <Top>0.01444in</Top>
+          <Left>0.11666in</Left>
+          <Height>0in</Height>
+          <Width>8.62167in</Width>
+          <ZIndex>4</ZIndex>
+          <Style>
+            <Border>
+              <Style>Solid</Style>
+            </Border>
+          </Style>
+        </Line>
+        <Line Name="Line20">
+          <Top>2.28667in</Top>
+          <Left>0.11806in</Left>
+          <Height>0in</Height>
+          <Width>8.62028in</Width>
+          <ZIndex>5</ZIndex>
+          <Style>
+            <Border>
+              <Style>Solid</Style>
+            </Border>
+          </Style>
+        </Line>
+        <Line Name="Line22">
+          <Top>0.01444in</Top>
+          <Left>0.11806in</Left>
+          <Height>2.27222in</Height>
+          <Width>0in</Width>
+          <ZIndex>6</ZIndex>
+          <Style>
+            <Border>
+              <Style>Solid</Style>
+            </Border>
+          </Style>
+        </Line>
+        <Line Name="Line23">
+          <Top>0.01445in</Top>
+          <Left>8.73833in</Left>
+          <Height>2.27222in</Height>
+          <Width>0in</Width>
+          <ZIndex>7</ZIndex>
+          <Style>
+            <Border>
+              <Style>Solid</Style>
+            </Border>
+          </Style>
+        </Line>
+        <Textbox Name="ClinicName2">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>=First(Fields!ClinicName.Value, "DataSet1")</Value>
+                  <Style>
+                    <FontFamily>Mangal</FontFamily>
+                    <FontWeight>Bold</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>ClinicName</rd:DefaultName>
+          <Top>3.36522cm</Top>
+          <Left>4.83733cm</Left>
+          <Height>0.6cm</Height>
+          <Width>5.05764cm</Width>
+          <ZIndex>8</ZIndex>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="AddressLine">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>=First(Fields!AddressLine.Value, "DataSet1")</Value>
+                  <Style>
+                    <FontFamily>Mangal</FontFamily>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value />
+                  <Style>
+                    <FontFamily>Mangal</FontFamily>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value />
+                  <Style>
+                    <FontFamily>Mangal</FontFamily>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>AddressLine</rd:DefaultName>
+          <Top>4.14161cm</Top>
+          <Left>4.83733cm</Left>
+          <Height>0.64615cm</Height>
+          <Width>5.05764cm</Width>
+          <ZIndex>9</ZIndex>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="Phone">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>=First(Fields!Phone.Value, "DataSet1")</Value>
+                  <Style>
+                    <FontFamily>Mangal</FontFamily>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>Phone</rd:DefaultName>
+          <Top>4.85832cm</Top>
+          <Left>4.83733cm</Left>
+          <Height>0.6cm</Height>
+          <Width>5.05764cm</Width>
+          <ZIndex>10</ZIndex>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="DoctorName">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>=First(Fields!DoctorName.Value, "DataSet1")</Value>
+                  <Style>
+                    <FontFamily>Mangal</FontFamily>
+                    <FontWeight>Bold</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style>
+                <TextAlign>Right</TextAlign>
+              </Style>
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>DoctorName</rd:DefaultName>
+          <Top>3.36522cm</Top>
+          <Left>13.22248cm</Left>
+          <Height>0.6cm</Height>
+          <Width>4.79174cm</Width>
+          <ZIndex>11</ZIndex>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="DegreeLine">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>=First(Fields!DegreeLine.Value, "DataSet1")</Value>
+                  <Style>
+                    <FontFamily>arial</FontFamily>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style>
+                <TextAlign>Right</TextAlign>
+              </Style>
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>DegreeLine</rd:DefaultName>
+          <Top>4.06266cm</Top>
+          <Left>14.12075cm</Left>
+          <Height>0.44881cm</Height>
+          <Width>3.89347cm</Width>
+          <ZIndex>12</ZIndex>
+          <Style>
+            <Border />
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="ExtraLine">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>=First(Fields!ExtraLine.Value, "DataSet1")</Value>
+                  <Style>
+                    <FontFamily>arial</FontFamily>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style>
+                <TextAlign>Right</TextAlign>
+              </Style>
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>ExtraLine</rd:DefaultName>
+          <Top>4.68786cm</Top>
+          <Left>14.12075cm</Left>
+          <Height>0.6cm</Height>
+          <Width>3.89347cm</Width>
+          <ZIndex>13</ZIndex>
+          <Style>
+            <Border />
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="RegNo">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>=First(Fields!RegNo.Value, "DataSet1")</Value>
+                  <Style />
+                </TextRun>
+              </TextRuns>
+              <Style>
+                <TextAlign>Right</TextAlign>
+              </Style>
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>RegNo</rd:DefaultName>
+          <Top>5.56681cm</Top>
+          <Left>14.12075cm</Left>
+          <Height>0.6cm</Height>
+          <Width>3.89347cm</Width>
+          <ZIndex>14</ZIndex>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+      </ReportItems>
+      <Style>
+        <Border>
+          <Style>None</Style>
+        </Border>
+      </Style>
+    </PageFooter>
+    <PageHeight>12in</PageHeight>
+    <PageWidth>11in</PageWidth>
+    <LeftMargin>1in</LeftMargin>
+    <RightMargin>0.75in</RightMargin>
+    <TopMargin>1in</TopMargin>
+    <Style />
+  </Page>
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="HSP001_DatabaseDataSet">
+      <ConnectionProperties>
+        <DataProvider>System.Data.DataSet</DataProvider>
+        <ConnectString>/* Local Connection */</ConnectString>
+      </ConnectionProperties>
+      <rd:DataSourceID>b887c8dc-478b-4a65-ae8d-dc5b15a3acd7</rd:DataSourceID>
+    </DataSource>
+    <DataSource Name="MClinicDataset">
+      <ConnectionProperties>
+        <DataProvider>System.Data.DataSet</DataProvider>
+        <ConnectString>/* Local Connection */</ConnectString>
+      </ConnectionProperties>
+      <rd:DataSourceID>99de878e-b45e-4744-8740-ee9f608a0968</rd:DataSourceID>
+    </DataSource>
+    <DataSource Name="MPriscritionDataset">
+      <ConnectionProperties>
+        <DataProvider>System.Data.DataSet</DataProvider>
+        <ConnectString>/* Local Connection */</ConnectString>
+      </ConnectionProperties>
+      <rd:DataSourceID>5e8bdc39-aeb9-4268-87ad-8048e56adcdb</rd:DataSourceID>
+    </DataSource>
+  </DataSources>
+  <DataSets>
+    <DataSet Name="DataSet1">
+      <Query>
+        <DataSourceName>MClinicDataset</DataSourceName>
+        <CommandText>/* Local Query */</CommandText>
+      </Query>
+      <Fields>
+        <Field Name="Id">
+          <DataField>Id</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="ClinicName">
+          <DataField>ClinicName</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="AddressLine">
+          <DataField>AddressLine</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Phone">
+          <DataField>Phone</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="DoctorName">
+          <DataField>DoctorName</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="DegreeLine">
+          <DataField>DegreeLine</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="RegNo">
+          <DataField>RegNo</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="ExtraLine">
+          <DataField>ExtraLine</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+      </Fields>
+      <rd:DataSetInfo>
+        <rd:DataSetName>MClinicDataset</rd:DataSetName>
+        <rd:SchemaPath>C:\Users\mayuri\Desktop\OPD Project\Small Hospital Patient Record System\Small Hospital Patient Record System\Small Hospital Patient Record System\MClinicDataset.xsd</rd:SchemaPath>
+        <rd:TableName>Clinic</rd:TableName>
+        <rd:TableAdapterFillMethod>Fill</rd:TableAdapterFillMethod>
+        <rd:TableAdapterGetDataMethod>GetData</rd:TableAdapterGetDataMethod>
+        <rd:TableAdapterName>ClinicTableAdapter</rd:TableAdapterName>
+      </rd:DataSetInfo>
+    </DataSet>
+    <DataSet Name="DataSet2">
+      <Query>
+        <DataSourceName>MPriscritionDataset</DataSourceName>
+        <CommandText>/* Local Query */</CommandText>
+      </Query>
+      <Fields>
+        <Field Name="Name">
+          <DataField>Name</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Phone">
+          <DataField>Phone</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Age">
+          <DataField>Age</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="Gender">
+          <DataField>Gender</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="PaitientVisitDate">
+          <DataField>PaitientVisitDate</DataField>
+          <rd:TypeName>System.DateTime</rd:TypeName>
+        </Field>
+        <Field Name="Diagnosis">
+          <DataField>Diagnosis</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Prescription">
+          <DataField>Prescription</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="PriscriptionVisitDate">
+          <DataField>PriscriptionVisitDate</DataField>
+          <rd:TypeName>System.DateTime</rd:TypeName>
+        </Field>
+        <Field Name="BP_Sys">
+          <DataField>BP_Sys</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="BP_Dia">
+          <DataField>BP_Dia</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="Pulse">
+          <DataField>Pulse</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="Weight">
+          <DataField>Weight</DataField>
+          <rd:TypeName>System.Decimal</rd:TypeName>
+        </Field>
+        <Field Name="Notes">
+          <DataField>Notes</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="DrugName">
+          <DataField>DrugName</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="MorningBefore">
+          <DataField>MorningBefore</DataField>
+          <rd:TypeName>System.Boolean</rd:TypeName>
+        </Field>
+        <Field Name="MorningAfter">
+          <DataField>MorningAfter</DataField>
+          <rd:TypeName>System.Boolean</rd:TypeName>
+        </Field>
+        <Field Name="AfternoonBefore">
+          <DataField>AfternoonBefore</DataField>
+          <rd:TypeName>System.Boolean</rd:TypeName>
+        </Field>
+        <Field Name="AfternoonAfter">
+          <DataField>AfternoonAfter</DataField>
+          <rd:TypeName>System.Boolean</rd:TypeName>
+        </Field>
+        <Field Name="NightBefore">
+          <DataField>NightBefore</DataField>
+          <rd:TypeName>System.Boolean</rd:TypeName>
+        </Field>
+        <Field Name="NightAfter">
+          <DataField>NightAfter</DataField>
+          <rd:TypeName>System.Boolean</rd:TypeName>
+        </Field>
+        <Field Name="Days">
+          <DataField>Days</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="Remarks">
+          <DataField>Remarks</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+      </Fields>
+      <rd:DataSetInfo>
+        <rd:DataSetName>MPriscritionDataset</rd:DataSetName>
+        <rd:SchemaPath>C:\Users\mayuri\Desktop\OPD Project\Small Hospital Patient Record System\Small Hospital Patient Record System\Small Hospital Patient Record System\MPriscritionDataset.xsd</rd:SchemaPath>
+        <rd:TableName>Priscription</rd:TableName>
+        <rd:TableAdapterFillMethod>Fill</rd:TableAdapterFillMethod>
+        <rd:TableAdapterGetDataMethod>GetData</rd:TableAdapterGetDataMethod>
+        <rd:TableAdapterName>PriscriptionTableAdapter</rd:TableAdapterName>
+      </rd:DataSetInfo>
+    </DataSet>
+  </DataSets>
+  <EmbeddedImages>
+    <EmbeddedImage Name="WhatsAppImage20250922at103828PM">
+      <MIMEType>image/jpeg</MIMEType>
+      <ImageData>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
+UILUIoQWoREH/9k=</ImageData>
+    </EmbeddedImage>
+  </EmbeddedImages>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>9e8dcd8f-0836-4ef7-b666-33c4ed95ed0f</rd:ReportID>
+</Report>

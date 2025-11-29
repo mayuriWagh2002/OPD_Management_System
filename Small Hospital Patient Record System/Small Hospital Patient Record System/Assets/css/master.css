@@ -1,0 +1,328 @@
+﻿/* ==================================
+   MODERN HOSPITAL THEME
+   ================================== */
+
+/* 1. FONT IMPORT */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* 2. CSS VARIABLES (NEW COLOR PALETTE & STYLES) */
+:root {
+    --font-sans: 'Inter', sans-serif;
+    --background: #f8fafc; /* Lighter, cleaner background */
+    --foreground: #0f172a;
+    --card: #ffffff;
+    --border: #e2e8f0;
+    --ring: #7dd3fc;
+    --primary: #0ea5e9; /* Sky Blue 500 */
+    --primary-dark: #0284c7; /* Sky Blue 600 */
+    --primary-foreground: #ffffff;
+    --sidebar: #ffffff;
+    --sidebar-foreground: #334155;
+    --sidebar-hover-bg: #f1f5f9;
+    --sidebar-active-bg: linear-gradient(90deg, var(--primary), var(--primary-dark));
+    --sidebar-active-foreground: #ffffff;
+    --muted-foreground: #64748b;
+    --radius: 12px;
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    --transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* 3. RESET & BASE STYLES */
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-sans);
+    background: var(--background);
+    color: var(--foreground);
+    line-height: 1.5;
+    overflow: hidden;
+}
+
+/* 4. LAYOUT */
+.app {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    grid-template-rows: auto 1fr;
+    grid-template-areas: "sidebar header" "sidebar main";
+}
+
+/* 5. SIDEBAR */
+.sidebar {
+    grid-area: sidebar;
+    background: var(--sidebar);
+    border-right: 1px solid var(--border);
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 260px;
+    overflow: auto;
+}
+.nav a,
+.logoutbtn {
+    text-decoration: none;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--primary-dark);
+    padding: 8px;
+}
+
+    .logo svg {
+        width: 28px;
+        height: 28px;
+        stroke: var(--primary);
+    }
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 16px;
+}
+
+    .nav a {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 10px 14px;
+        border-radius: 8px;
+        color: var(--sidebar-foreground);
+        font-weight: 500;
+        text-decoration: none;
+        transition: var(--transition);
+    }
+
+        .nav a:hover {
+            background: var(--sidebar-hover-bg);
+            color: var(--foreground);
+        }
+
+        .nav a.active {
+            background: var(--sidebar-active-bg);
+            color: var(--sidebar-active-foreground);
+            box-shadow: var(--shadow-md);
+        }
+
+        .nav a svg {
+            width: 20px;
+            height: 20px;
+            stroke-width: 2;
+            transition: var(--transition);
+        }
+
+        .nav a:hover svg {
+            transform: scale(1.1);
+        }
+
+        .nav a.active svg {
+            stroke: var(--sidebar-active-foreground);
+        }
+
+.spacer {
+    flex: 1;
+}
+
+.sidebar-footer {
+    text-align: center;
+}
+
+.small {
+    font-size: 12px;
+    color: var(--muted-foreground);
+    margin-bottom: 8px;
+}
+
+.logoutbtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    color: var(--sidebar-foreground);
+    background: #fff;
+    border: 1px solid var(--border);
+    font-weight: 600;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+    .logoutbtn:hover {
+        background: var(--sidebar-hover-bg);
+        border-color: #cbd5e1;
+    }
+
+/* 6. HEADER */
+.header {
+    grid-area: header;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 24px;
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: saturate(180%) blur(10px);
+    border-bottom: 1px solid var(--border);
+}
+
+.page-title {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.header-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.iconbtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--foreground);
+    transition: var(--transition);
+}
+
+    .iconbtn:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-md);
+        border-color: #cbd5e1;
+    }
+
+.menu-toggle {
+    display: none;
+}
+
+/* 7. MAIN CONTENT */
+.main {
+    grid-area: main;
+    padding: 24px;
+    min-height: 0;
+    overflow: auto;
+}
+
+/* 8. ANIMATIONS */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeInUp 0.5s ease-out both;
+}
+/* Staggered animation for sidebar links */
+.nav a {
+    opacity: 0;
+    animation: fadeInUp 0.4s ease-out both;
+}
+
+    .nav a:nth-child(1) {
+        animation-delay: 0.1s;
+    }
+
+    .nav a:nth-child(2) {
+        animation-delay: 0.15s;
+    }
+
+    .nav a:nth-child(3) {
+        animation-delay: 0.2s;
+    }
+
+    .nav a:nth-child(4) {
+        animation-delay: 0.25s;
+    }
+
+    .nav a:nth-child(5) {
+        animation-delay: 0.3s;
+    }
+
+
+/* 9. RESPONSIVENESS */
+@media (max-width: 1024px) {
+    body {
+        overflow: auto;
+    }
+
+    .app {
+        height: auto;
+        grid-template-columns: 1fr;
+        grid-template-areas: "header" "main";
+    }
+
+    .sidebar {
+        transform: translateX(-100%);
+        transition: transform 0.3s ease-in-out;
+        z-index: 30;
+    }
+
+        .sidebar.open {
+            transform: translateX(0);
+            box-shadow: var(--shadow-lg);
+        }
+
+    .menu-toggle {
+        display: inline-flex;
+    }
+
+    .main {
+        overflow: visible;
+    }
+
+    .scrim {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.4);
+        z-index: 29;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s ease-in-out;
+    }
+
+        .scrim.show {
+            opacity: 1;
+            pointer-events: auto;
+        }
+}
+
+/* 10. REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}

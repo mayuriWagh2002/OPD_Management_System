@@ -1,0 +1,143 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="MainMaster.master.cs" Inherits="Small_Hospital_Patient_Record_System.MainMaster" %>
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Small Hospital PRS</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link href="<%= ResolveUrl("~/Assets/css/master.css") %>" rel="stylesheet" />
+
+    <script src="https://unpkg.com/feather-icons"></script>
+    
+    <asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder>
+</head>
+
+<body>
+    <form id="form1" runat="server">
+        <div class="app" id="appRoot">
+            
+            <aside id="sidebar" class="sidebar" aria-label="Primary Navigation">
+                <div class="logo">
+                    <i data-feather="heart"></i>
+                    <span>Hospital PRS</span>
+                </div>
+
+                <nav class="nav" role="navigation">
+    <!-- Existing Links -->
+    <a id="navDashboard" runat="server" href="PatientDashboard.aspx">
+        <i data-feather="home"></i>
+        <span>Dashboard</span>
+    </a>
+    <a id="navAddPatient" runat="server" href="AddPatient.aspx">
+        <i data-feather="user-plus"></i>
+        <span>Add New Patient</span>
+    </a>
+    <a id="navSearch" runat="server" href="PatientSearch.aspx">
+        <i data-feather="search"></i>
+        <span>Patient History</span>
+    </a>
+                   
+                    <a id="A3" runat="server" href="~/FitnessHistory.aspx">
+        <i data-feather="search"></i>
+        <span>Fitness History</span>
+    </a>
+                    <a id="A4" runat="server" href="IllnessHistory.aspx">
+        <i data-feather="search"></i>
+        <span>Illness History</span>
+    </a>
+                    <a id="A5" runat="server" href="PaymentHistory.aspx">
+        <i data-feather="search"></i>
+        <span>Payment History</span>
+    </a>
+    
+    <!-- New Medical Certificate Link with Sub-buttons -->
+    <a id="navMedicalCertificate" runat="server" href="#" onclick="toggleSubButtons()">
+        <i data-feather="file-text"></i>
+        <span>Medical Certificate</span>
+    </a>
+    
+    <!-- Hidden sub-buttons for Fitness and Illness -->
+    <div id="subButtons" style="display: none;">
+        <a id="navFitness" runat="server" href="AddFitness.aspx">
+            <i data-feather="check-circle"></i>
+            <span>Fitness Certificate</span>
+        </a>
+        <a id="navIllness" runat="server" href="AddIllness.aspx">
+            <i data-feather="user-x"></i>
+            <span>Illness Certificate</span>
+        </a>
+    </div>
+                    
+                     <a id="A1" runat="server" href="AddPaymentReceipt.aspx">
+        <i data-feather="credit-card"></i>
+        <span>  Cash Receipt </span>
+    </a>
+        <a id="A2" runat="server" href="AddReference.aspx">
+        <i data-feather="search"></i>
+        <span>Reference Letter</span>
+    </a>
+</nav>
+ 
+<script>
+    function toggleSubButtons() {
+        // Toggle the visibility of the sub-buttons (Fitness and Illness)
+        var subButtons = document.getElementById('subButtons');
+        subButtons.style.display = subButtons.style.display === 'none' ? 'block' : 'none';
+    }
+</script>
+
+
+   
+
+                    <%--<a id="navSettings" runat="server" href="Settings.aspx"><i data-feather="settings"></i><span>Settings</span></a>--%>
+                    <%--<a id="A1" runat="server" href="Settings.aspx"><i data-feather="settings"></i><span>Reference</span></a>
+                    <a id="A2" runat="server" href="Settings.aspx"><i data-feather="settings"></i><span>Reciept</span></a>--%>
+         
+                </nav>
+
+                <div class="spacer"></div>
+
+                <%--<div class="sidebar-footer">
+                    <div class="small">v1.0 • Offline Mode</div>
+                    <asp:LinkButton ID="btnLogout" runat="server" CssClass="logoutbtn">
+                        <i data-feather="log-out"></i><span>Logout</span>
+                    </asp:LinkButton>
+                </div>--%>
+            </aside>
+
+            <div id="scrim" class="scrim" aria-hidden="true"></div>
+
+            <header class="header" role="banner">
+                <button type="button" id="openMenu" class="iconbtn menu-toggle" aria-label="Open menu">
+                    <i data-feather="menu"></i>
+                </button>
+
+                <h1 class="page-title">
+                    <asp:ContentPlaceHolder ID="PageHeading" runat="server"></asp:ContentPlaceHolder>
+                </h1>
+
+                <div class="header-actions">
+                    <button type="button" class="iconbtn" onclick="window.location.reload();">
+                        <i data-feather="refresh-cw"></i>
+                    </button>
+                </div>
+            </header>
+
+            <main class="main" role="main">
+                <div class="content fade-in">
+                    <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+                </div>
+            </main>
+        </div>
+
+        <script src="<%= ResolveUrl("~/Assets/js/master.js") %>"></script>
+        
+        <asp:ContentPlaceHolder ID="FooterScripts" runat="server" />
+    </form>
+</body>
+</html>

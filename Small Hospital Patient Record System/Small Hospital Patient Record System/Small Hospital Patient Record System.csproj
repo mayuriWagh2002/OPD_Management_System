@@ -1,0 +1,923 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{2669EC9D-4FB2-48A7-AAC8-AE53B1DAF4B4}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Small_Hospital_Patient_Record_System</RootNamespace>
+    <AssemblyName>Small Hospital Patient Record System</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress>
+    </Use64BitIISExpress>
+    <IISExpressSSLPort>44380</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.ReportViewer.Common, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.140.340.80\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.140.340.80\lib\net40\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Design, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.140.340.80\lib\net40\Microsoft.ReportViewer.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.140.340.80\lib\net40\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WebDesign, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.140.340.80\lib\net40\Microsoft.ReportViewer.WebDesign.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WebForms, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.140.340.80\lib\net40\Microsoft.ReportViewer.WebForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.140.340.80\lib\net40\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SqlServer.Types.14.0.314.76\lib\net40\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Composition" />
+    <Reference Include="System.ComponentModel.Composition.Registration" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="Microsoft.Web.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.Web.Infrastructure.1.0.0.0\lib\net40\Microsoft.Web.Infrastructure.dll</HintPath>
+    </Reference>
+    <Reference Include="AspNet.ScriptManager.bootstrap">
+      <HintPath>..\packages\AspNet.ScriptManager.bootstrap.3.4.1\lib\net45\AspNet.ScriptManager.bootstrap.dll</HintPath>
+    </Reference>
+    <Reference Include="AspNet.ScriptManager.jQuery">
+      <HintPath>..\packages\AspNet.ScriptManager.jQuery.3.4.1\lib\net45\AspNet.ScriptManager.jQuery.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ScriptManager.MSAjax">
+      <HintPath>..\packages\Microsoft.AspNet.ScriptManager.MSAjax.5.0.0\lib\net45\Microsoft.ScriptManager.MSAjax.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ScriptManager.WebForms">
+      <HintPath>..\packages\Microsoft.AspNet.ScriptManager.WebForms.5.0.0\lib\net45\Microsoft.ScriptManager.WebForms.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Optimization, Version=1.1.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35">
+      <HintPath>..\packages\Microsoft.AspNet.Web.Optimization.1.1.3\lib\net40\System.Web.Optimization.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\packages\Newtonsoft.Json.12.0.2\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="WebGrease">
+      <Private>True</Private>
+      <HintPath>..\packages\WebGrease.1.6.0\lib\WebGrease.dll</HintPath>
+    </Reference>
+    <Reference Include="Antlr3.Runtime">
+      <Private>True</Private>
+      <HintPath>..\packages\Antlr.3.5.0.2\lib\Antlr3.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.Web.Optimization.WebForms">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.Web.Optimization.WebForms.1.1.3\lib\net45\Microsoft.AspNet.Web.Optimization.WebForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.FriendlyUrls">
+      <HintPath>..\packages\Microsoft.AspNet.FriendlyUrls.Core.1.0.2\lib\net45\Microsoft.AspNet.FriendlyUrls.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="AddFitness.aspx" />
+    <Content Include="AddIllness.aspx" />
+    <Content Include="AddPatient.aspx" />
+    <Content Include="AddReference.aspx" />
+    <Content Include="Assets\css\master.css" />
+    <Content Include="Assets\js\master.js" />
+    <Content Include="Assets\js\medicines.data.js" />
+    <Content Include="Assets\js\medicines.ui.js" />
+    <Content Include="download.png" />
+    <Content Include="Contact.aspx" />
+    <Content Include="Content\bootstrap-theme.css" />
+    <Content Include="Content\bootstrap-theme.min.css" />
+    <Content Include="Content\bootstrap.css" />
+    <Content Include="Content\bootstrap.min.css" />
+    <Content Include="Content\Site.css" />
+    <Content Include="CreatePrescription.aspx" />
+    <Content Include="Default.aspx" />
+    <Content Include="favicon.ico" />
+    <Content Include="FitnessHistory.aspx" />
+    <Content Include="FitnessReport.aspx" />
+    <Content Include="Fitness_Certificate.aspx" />
+    <Content Include="fonts\glyphicons-halflings-regular.svg" />
+    <Content Include="Global.asax" />
+    <Content Include="fonts\glyphicons-halflings-regular.woff2" />
+    <Content Include="fonts\glyphicons-halflings-regular.woff" />
+    <Content Include="fonts\glyphicons-halflings-regular.ttf" />
+    <Content Include="fonts\glyphicons-halflings-regular.eot" />
+    <Content Include="Content\bootstrap.min.css.map" />
+    <Content Include="Content\bootstrap.css.map" />
+    <Content Include="Content\bootstrap-theme.min.css.map" />
+    <Content Include="Content\bootstrap-theme.css.map" />
+    <Content Include="IllnessHistory.aspx" />
+    <Content Include="illnessReport.aspx" />
+    <Content Include="MainMaster.Master" />
+    <Content Include="HSP001_DatabaseDataSet.xsc">
+      <DependentUpon>HSP001_DatabaseDataSet.xsd</DependentUpon>
+    </Content>
+    <Content Include="Clinic.xsc">
+      <DependentUpon>Clinic.xsd</DependentUpon>
+    </Content>
+    <None Include="Clinic.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Clinic.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="Clinic.xss">
+      <DependentUpon>Clinic.xsd</DependentUpon>
+    </Content>
+    <Content Include="Clinic1.xsc">
+      <DependentUpon>Clinic1.xsd</DependentUpon>
+    </Content>
+    <None Include="Clinic1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Clinic1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="Clinic1.xss">
+      <DependentUpon>Clinic1.xsd</DependentUpon>
+    </Content>
+    <Content Include="Clinic2.xsc">
+      <DependentUpon>Clinic2.xsd</DependentUpon>
+    </Content>
+    <None Include="Clinic2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Clinic2.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="Clinic2.xss">
+      <DependentUpon>Clinic2.xsd</DependentUpon>
+    </Content>
+    <Content Include="ClinicM1.xsc">
+      <DependentUpon>ClinicM1.xsd</DependentUpon>
+    </Content>
+    <Content Include="Clinic3.xsc">
+      <DependentUpon>Clinic3.xsd</DependentUpon>
+    </Content>
+    <None Include="Clinic3.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Clinic3.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="Clinic3.xss">
+      <DependentUpon>Clinic3.xsd</DependentUpon>
+    </Content>
+    <Content Include="Clinic4.xsc">
+      <DependentUpon>Clinic4.xsd</DependentUpon>
+    </Content>
+    <None Include="Clinic4.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Clinic4.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="Clinic4.xss">
+      <DependentUpon>Clinic4.xsd</DependentUpon>
+    </Content>
+    <None Include="ClinicM1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>ClinicM1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="ClinicM1.xss">
+      <DependentUpon>ClinicM1.xsd</DependentUpon>
+    </Content>
+    <Content Include="Fitness1.xsc">
+      <DependentUpon>Fitness1.xsd</DependentUpon>
+    </Content>
+    <None Include="Fitness1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Fitness1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="Fitness1.xss">
+      <DependentUpon>Fitness1.xsd</DependentUpon>
+    </Content>
+    <Content Include="FitnessNewDataset.xsc">
+      <DependentUpon>FitnessNewDataset.xsd</DependentUpon>
+    </Content>
+    <None Include="FitnessNewDataset.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>FitnessNewDataset.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="FitnessNewDataset.xss">
+      <DependentUpon>FitnessNewDataset.xsd</DependentUpon>
+    </Content>
+    <None Include="HSP001_DatabaseDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>HSP001_DatabaseDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="HSP001_DatabaseDataSet.xss">
+      <DependentUpon>HSP001_DatabaseDataSet.xsd</DependentUpon>
+    </Content>
+    <Content Include="HSP001_DatabaseDataSet1.xsc">
+      <DependentUpon>HSP001_DatabaseDataSet1.xsd</DependentUpon>
+    </Content>
+    <None Include="HSP001_DatabaseDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>HSP001_DatabaseDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="HSP001_DatabaseDataSet1.xss">
+      <DependentUpon>HSP001_DatabaseDataSet1.xsd</DependentUpon>
+    </Content>
+    <Content Include="HSP001_DatabaseDataSet2.xsc">
+      <DependentUpon>HSP001_DatabaseDataSet2.xsd</DependentUpon>
+    </Content>
+    <None Include="HSP001_DatabaseDataSet2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>HSP001_DatabaseDataSet2.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="HSP001_DatabaseDataSet2.xss">
+      <DependentUpon>HSP001_DatabaseDataSet2.xsd</DependentUpon>
+    </Content>
+    <Content Include="HSP001_DatabaseDataSet3.xsc">
+      <DependentUpon>HSP001_DatabaseDataSet3.xsd</DependentUpon>
+    </Content>
+    <None Include="HSP001_DatabaseDataSet3.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>HSP001_DatabaseDataSet3.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="HSP001_DatabaseDataSet3.xss">
+      <DependentUpon>HSP001_DatabaseDataSet3.xsd</DependentUpon>
+    </Content>
+    <Content Include="AddPaymentReceipt.aspx" />
+    <Content Include="PaymentHistory.aspx" />
+    <Content Include="PaymentReceiptReport.aspx" />
+    <Content Include="Priscription.xsc">
+      <DependentUpon>Priscription.xsd</DependentUpon>
+    </Content>
+    <Content Include="MClinicDataset.xsc">
+      <DependentUpon>MClinicDataset.xsd</DependentUpon>
+    </Content>
+    <Content Include="illnessCertificate.xsc">
+      <DependentUpon>illnessCertificate.xsd</DependentUpon>
+    </Content>
+    <None Include="illnessCertificate.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>illnessCertificate.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="illnessCertificate.xss">
+      <DependentUpon>illnessCertificate.xsd</DependentUpon>
+    </Content>
+    <None Include="MClinicDataset.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>MClinicDataset.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="MClinicDataset.xss">
+      <DependentUpon>MClinicDataset.xsd</DependentUpon>
+    </Content>
+    <Content Include="MPriscritionDataset.xsc">
+      <DependentUpon>MPriscritionDataset.xsd</DependentUpon>
+    </Content>
+    <None Include="MPriscritionDataset.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>MPriscritionDataset.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="MPriscritionDataset.xss">
+      <DependentUpon>MPriscritionDataset.xsd</DependentUpon>
+    </Content>
+    <Content Include="PaymentReceipt1.xsc">
+      <DependentUpon>PaymentReceipt1.xsd</DependentUpon>
+    </Content>
+    <Content Include="paymentDataset.xsc">
+      <DependentUpon>paymentDataset.xsd</DependentUpon>
+    </Content>
+    <None Include="paymentDataset.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>paymentDataset.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="paymentDataset.xss">
+      <DependentUpon>paymentDataset.xsd</DependentUpon>
+    </Content>
+    <None Include="PaymentReceipt1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>PaymentReceipt1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="PaymentReceipt1.xss">
+      <DependentUpon>PaymentReceipt1.xsd</DependentUpon>
+    </Content>
+    <None Include="Priscription.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Priscription.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="Priscription.xss">
+      <DependentUpon>Priscription.xsd</DependentUpon>
+    </Content>
+    <Content Include="Priscription1.xsc">
+      <DependentUpon>Priscription1.xsd</DependentUpon>
+    </Content>
+    <None Include="Priscription1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Priscription1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="Priscription1.xss">
+      <DependentUpon>Priscription1.xsd</DependentUpon>
+    </Content>
+    <Content Include="Priscription2.xsc">
+      <DependentUpon>Priscription2.xsd</DependentUpon>
+    </Content>
+    <None Include="Priscription2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Priscription2.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="Priscription2.xss">
+      <DependentUpon>Priscription2.xsd</DependentUpon>
+    </Content>
+    <Content Include="Priscription3.xsc">
+      <DependentUpon>Priscription3.xsd</DependentUpon>
+    </Content>
+    <None Include="Priscription3.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Priscription3.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="Priscription3.xss">
+      <DependentUpon>Priscription3.xsd</DependentUpon>
+    </Content>
+    <Content Include="priscription8.xsc">
+      <DependentUpon>priscription8.xsd</DependentUpon>
+    </Content>
+    <Content Include="priscription5.xsc">
+      <DependentUpon>priscription5.xsd</DependentUpon>
+    </Content>
+    <None Include="priscription5.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>priscription5.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="priscription5.xss">
+      <DependentUpon>priscription5.xsd</DependentUpon>
+    </Content>
+    <None Include="priscription8.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>priscription8.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="priscription8.xss">
+      <DependentUpon>priscription8.xsd</DependentUpon>
+    </Content>
+    <Content Include="RefrenceDataset.xsc">
+      <DependentUpon>RefrenceDataset.xsd</DependentUpon>
+    </Content>
+    <None Include="RefrenceDataset.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>RefrenceDataset.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="RefrenceDataset.xss">
+      <DependentUpon>RefrenceDataset.xsd</DependentUpon>
+    </Content>
+    <None Include="Scripts\jquery-3.4.1.intellisense.js" />
+    <Content Include="LoginForm.aspx" />
+    <Content Include="PatientDashboard.aspx" />
+    <Content Include="PatientDetails.aspx" />
+    <Content Include="PatientSearch.aspx" />
+    <Content Include="PendingImages.aspx" />
+    <Content Include="PrintPrescription.aspx" />
+    <Content Include="PriscriptionReport.aspx" />
+    <Content Include="ReferenceLetter.aspx" />
+    <Content Include="Scripts\bootstrap.js" />
+    <Content Include="Scripts\bootstrap.min.js" />
+    <Content Include="Scripts\jquery-3.4.1.js" />
+    <Content Include="Scripts\jquery-3.4.1.min.js" />
+    <Content Include="Scripts\jquery-3.4.1.slim.js" />
+    <Content Include="Scripts\jquery-3.4.1.slim.min.js" />
+    <Content Include="Scripts\modernizr-2.8.3.js" />
+    <Content Include="Scripts\WebForms\DetailsView.js" />
+    <Content Include="Scripts\WebForms\Focus.js" />
+    <Content Include="Scripts\WebForms\GridView.js" />
+    <Content Include="Scripts\WebForms\Menu.js" />
+    <Content Include="Scripts\WebForms\MenuStandards.js" />
+    <Content Include="Scripts\WebForms\MSAjax\MicrosoftAjax.js" />
+    <Content Include="Scripts\WebForms\MSAjax\MicrosoftAjaxApplicationServices.js" />
+    <Content Include="Scripts\WebForms\MSAjax\MicrosoftAjaxComponentModel.js" />
+    <Content Include="Scripts\WebForms\MSAjax\MicrosoftAjaxCore.js" />
+    <Content Include="Scripts\WebForms\MSAjax\MicrosoftAjaxGlobalization.js" />
+    <Content Include="Scripts\WebForms\MSAjax\MicrosoftAjaxHistory.js" />
+    <Content Include="Scripts\WebForms\MSAjax\MicrosoftAjaxNetwork.js" />
+    <Content Include="Scripts\WebForms\MSAjax\MicrosoftAjaxSerialization.js" />
+    <Content Include="Scripts\WebForms\MSAjax\MicrosoftAjaxTimer.js" />
+    <Content Include="Scripts\WebForms\MSAjax\MicrosoftAjaxWebForms.js" />
+    <Content Include="Scripts\WebForms\MSAjax\MicrosoftAjaxWebServices.js" />
+    <Content Include="Scripts\WebForms\SmartNav.js" />
+    <Content Include="Scripts\WebForms\TreeView.js" />
+    <Content Include="Scripts\WebForms\WebForms.js" />
+    <Content Include="Scripts\WebForms\WebParts.js" />
+    <Content Include="Scripts\WebForms\WebUIValidation.js" />
+    <Content Include="Settings.aspx" />
+    <Content Include="SqlServerTypes\readme.htm" />
+    <Content Include="SqlServerTypes\x64\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x64\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="ViewSwitcher.ascx" />
+    <Content Include="Web.config" />
+    <Content Include="Bundle.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AddFitness.aspx.cs">
+      <DependentUpon>AddFitness.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AddFitness.aspx.designer.cs">
+      <DependentUpon>AddFitness.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AddIllness.aspx.cs">
+      <DependentUpon>AddIllness.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AddIllness.aspx.designer.cs">
+      <DependentUpon>AddIllness.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AddPatient.aspx.cs">
+      <DependentUpon>AddPatient.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AddPatient.aspx.designer.cs">
+      <DependentUpon>AddPatient.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AddReference.aspx.cs">
+      <DependentUpon>AddReference.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AddReference.aspx.designer.cs">
+      <DependentUpon>AddReference.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="App_Start\BundleConfig.cs" />
+    <Compile Include="App_Start\RouteConfig.cs" />
+    <Compile Include="Business_Layer\Database.cs" />
+    <Compile Include="Clinic.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Clinic.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Clinic1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Clinic1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Clinic2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Clinic2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Clinic3.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Clinic3.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Clinic4.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Clinic4.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="ClinicM1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ClinicM1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Contact.aspx.cs">
+      <DependentUpon>Contact.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Contact.aspx.designer.cs">
+      <DependentUpon>Contact.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreatePrescription.aspx.cs">
+      <DependentUpon>CreatePrescription.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreatePrescription.aspx.designer.cs">
+      <DependentUpon>CreatePrescription.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Data_Layer\DatabaseDB.cs" />
+    <Compile Include="Default.aspx.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Fitness1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Fitness1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="FitnessHistory.aspx.cs">
+      <DependentUpon>FitnessHistory.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="FitnessHistory.aspx.designer.cs">
+      <DependentUpon>FitnessHistory.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="FitnessNewDataset.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>FitnessNewDataset.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="FitnessReport.aspx.cs">
+      <DependentUpon>FitnessReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="FitnessReport.aspx.designer.cs">
+      <DependentUpon>FitnessReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Fitness_Certificate.aspx.cs">
+      <DependentUpon>Fitness_Certificate.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Fitness_Certificate.aspx.designer.cs">
+      <DependentUpon>Fitness_Certificate.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="HSP001_DatabaseDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>HSP001_DatabaseDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="HSP001_DatabaseDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>HSP001_DatabaseDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="HSP001_DatabaseDataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>HSP001_DatabaseDataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="HSP001_DatabaseDataSet3.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>HSP001_DatabaseDataSet3.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="illnessCertificate.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>illnessCertificate.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="IllnessHistory.aspx.cs">
+      <DependentUpon>IllnessHistory.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="IllnessHistory.aspx.designer.cs">
+      <DependentUpon>IllnessHistory.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="illnessReport.aspx.cs">
+      <DependentUpon>illnessReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="illnessReport.aspx.designer.cs">
+      <DependentUpon>illnessReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LoginForm.aspx.cs">
+      <DependentUpon>LoginForm.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LoginForm.aspx.designer.cs">
+      <DependentUpon>LoginForm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MainMaster.Master.cs">
+      <DependentUpon>MainMaster.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MainMaster.Master.designer.cs">
+      <DependentUpon>MainMaster.Master</DependentUpon>
+    </Compile>
+    <Compile Include="MClinicDataset.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>MClinicDataset.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="MPriscritionDataset.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>MPriscritionDataset.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PatientDashboard.aspx.cs">
+      <DependentUpon>PatientDashboard.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PatientDashboard.aspx.designer.cs">
+      <DependentUpon>PatientDashboard.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PatientDetails.aspx.cs">
+      <DependentUpon>PatientDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PatientDetails.aspx.designer.cs">
+      <DependentUpon>PatientDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PatientSearch.aspx.cs">
+      <DependentUpon>PatientSearch.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PatientSearch.aspx.designer.cs">
+      <DependentUpon>PatientSearch.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AddPaymentReceipt.aspx.cs">
+      <DependentUpon>AddPaymentReceipt.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AddPaymentReceipt.aspx.designer.cs">
+      <DependentUpon>AddPaymentReceipt.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="paymentDataset.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>paymentDataset.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PaymentHistory.aspx.cs">
+      <DependentUpon>PaymentHistory.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PaymentHistory.aspx.designer.cs">
+      <DependentUpon>PaymentHistory.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PaymentReceipt1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PaymentReceipt1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PaymentReceiptReport.aspx.cs">
+      <DependentUpon>PaymentReceiptReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PaymentReceiptReport.aspx.designer.cs">
+      <DependentUpon>PaymentReceiptReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PendingImages.aspx.cs">
+      <DependentUpon>PendingImages.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PendingImages.aspx.designer.cs">
+      <DependentUpon>PendingImages.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PrintPrescription.aspx.cs">
+      <DependentUpon>PrintPrescription.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PrintPrescription.aspx.designer.cs">
+      <DependentUpon>PrintPrescription.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Priscription.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Priscription.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Priscription1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Priscription1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Priscription2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Priscription2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Priscription3.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Priscription3.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="priscription5.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>priscription5.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="priscription8.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>priscription8.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PriscriptionReport.aspx.cs">
+      <DependentUpon>PriscriptionReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PriscriptionReport.aspx.designer.cs">
+      <DependentUpon>PriscriptionReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ReferenceLetter.aspx.cs">
+      <DependentUpon>ReferenceLetter.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ReferenceLetter.aspx.designer.cs">
+      <DependentUpon>ReferenceLetter.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RefrenceDataset.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RefrenceDataset.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Settings.aspx.cs">
+      <DependentUpon>Settings.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Settings.aspx.designer.cs">
+      <DependentUpon>Settings.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SHP001_DatabaseDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SHP001_DatabaseDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="SHP001_DatabaseDataSet3.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SHP001_DatabaseDataSet3.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="SHP001_DatabaseDataSetNew.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SHP001_DatabaseDataSetNew.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="SqlServerTypes\Loader.cs" />
+    <Compile Include="ViewSwitcher.ascx.cs">
+      <DependentUpon>ViewSwitcher.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ViewSwitcher.ascx.designer.cs">
+      <DependentUpon>ViewSwitcher.ascx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+    <Folder Include="Uploads\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <Content Include="Scripts\jquery-3.4.1.slim.min.map" />
+    <Content Include="Scripts\jquery-3.4.1.min.map" />
+    <Content Include="SHP001_DatabaseDataSet.xsc">
+      <DependentUpon>SHP001_DatabaseDataSet.xsd</DependentUpon>
+    </Content>
+    <None Include="SHP001_DatabaseDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>SHP001_DatabaseDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="SHP001_DatabaseDataSet.xss">
+      <DependentUpon>SHP001_DatabaseDataSet.xsd</DependentUpon>
+    </Content>
+    <Content Include="SHP001_DatabaseDataSet3.xsc">
+      <DependentUpon>SHP001_DatabaseDataSet3.xsd</DependentUpon>
+    </Content>
+    <None Include="SHP001_DatabaseDataSet3.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>SHP001_DatabaseDataSet3.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="SHP001_DatabaseDataSet3.xss">
+      <DependentUpon>SHP001_DatabaseDataSet3.xsd</DependentUpon>
+    </Content>
+    <Content Include="SHP001_DatabaseDataSetNew.xsc">
+      <DependentUpon>SHP001_DatabaseDataSetNew.xsd</DependentUpon>
+    </Content>
+    <None Include="SHP001_DatabaseDataSetNew.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>SHP001_DatabaseDataSetNew.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="SHP001_DatabaseDataSetNew.xss">
+      <DependentUpon>SHP001_DatabaseDataSetNew.xsd</DependentUpon>
+    </Content>
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="FitnessReportWizard.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IllnessReportWizard.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BlankForm.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <EmbeddedResource Include="M.rdlc" />
+    <Content Include="PriscriptionReport.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="PaymentReceiptWizard.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <EmbeddedResource Include="PriscriptionReportmy.rdlc" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>59403</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44390/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
